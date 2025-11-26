@@ -1,0 +1,19 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "TabletAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "TabletAbility_label",
+      "value": "label"
+    },{
+      "name": "product_name",
+      "value": "平板"
+    }
+  ]
+}

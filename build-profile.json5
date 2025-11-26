@@ -1,0 +1,72 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/bangbangji/.ohos/config/default_Test_Navigation_TLxdTu1eEU78bYnj2Wsf4C4gntiWrpHLoK0dB4NyfXs=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A4ACBDC4D11CB1E1E374CDE804CAC8F1BFB2847CF061283F7F3D6A4110E54F19995025959A3C3",
+          "profile": "/Users/bangbangji/.ohos/config/default_Test_Navigation_TLxdTu1eEU78bYnj2Wsf4C4gntiWrpHLoK0dB4NyfXs=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/bangbangji/.ohos/config/default_Test_Navigation_TLxdTu1eEU78bYnj2Wsf4C4gntiWrpHLoK0dB4NyfXs=.p12",
+          "storePassword": "0000001AF8BDE3D79166B0EBEECFD8B410A0607D2283769A871A1C3F20E5EE96105B1BDFD7B27F4A0C69"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.1.1(19)",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "phone",
+      "srcPath": "./product/phone",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tablet",
+      "srcPath": "./product/tablet",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "library",
+      "srcPath": "./commons/library",
+    }
+  ]
+}
